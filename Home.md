@@ -1,4 +1,4 @@
-Welcome to the P-Table-2 wiki!
+# **Welcome to the P-Table-2 wiki!**
 
 **P-Table:**
 A simple component for Angular 2 which has sorting, filtering, paging, column resize feature. It’s open source you can easily modify this component so that you can easily use this in your project. No dependency for 3rd party.
@@ -7,7 +7,7 @@ A simple component for Angular 2 which has sorting, filtering, paging, column re
 **Installation**
 To install p-table in your project just copy p-table (File location: app/Shared/component/) folder and paste in your project and registry this component in your module. 
 
-Inputs:
+Inputs:<br/>
 	pTableSetting
 	--tableID (?string) – If you want to set table Id, you can easily set as input otherwise component will set it automatically.
 	--tableClass (?string) – If you want to set additional class for this table use this input and set your class name.
